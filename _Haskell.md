@@ -1,1 +1,0 @@
-Haskell says hello.
